@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0066-plus-one](https://github.com/DHEEMANTH241106/LeetCodeSolutions/tree/master/0066-plus-one) |
 | [0204-count-primes](https://github.com/DHEEMANTH241106/LeetCodeSolutions/tree/master/0204-count-primes) |
+| [2302-count-subarrays-with-score-less-than-k](https://github.com/DHEEMANTH241106/LeetCodeSolutions/tree/master/2302-count-subarrays-with-score-less-than-k) |
 ## Enumeration
 |  |
 | ------- |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/DHEEMANTH241106/LeetCodeSolutions/tree/master/0069-sqrtx) |
+| [2302-count-subarrays-with-score-less-than-k](https://github.com/DHEEMANTH241106/LeetCodeSolutions/tree/master/2302-count-subarrays-with-score-less-than-k) |
 ## Newton's Method
 |  |
 | ------- |
@@ -64,4 +66,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/DHEEMANTH241106/LeetCodeSolutions/tree/master/0202-happy-number) |
+## Sliding Window
+|  |
+| ------- |
+| [2302-count-subarrays-with-score-less-than-k](https://github.com/DHEEMANTH241106/LeetCodeSolutions/tree/master/2302-count-subarrays-with-score-less-than-k) |
+## Prefix Sum
+|  |
+| ------- |
+| [2302-count-subarrays-with-score-less-than-k](https://github.com/DHEEMANTH241106/LeetCodeSolutions/tree/master/2302-count-subarrays-with-score-less-than-k) |
 <!---LeetCode Topics End-->
